@@ -6,3 +6,7 @@ dist/
 .idea/
 
 coverage/
+
+cypress/screenshots/
+cypress/videos/
+cypress/results/

@@ -29,5 +29,5 @@ export default {
   collectCoverageFrom: ['src/**/*.{js,jsx}'],
   coverageDirectory: 'coverage',
   coverageReporters: ['text', 'html', 'lcov', 'json-summary'],
-  coverageThreshold: { global: { statements: 50, functions: 50, lines: 50 } },
+  coverageThreshold: { global: { statements: 90, functions: 90, lines: 90 } },
 };
